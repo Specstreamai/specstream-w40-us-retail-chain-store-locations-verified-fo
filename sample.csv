@@ -1,0 +1,51 @@
+brand_label,scale_label,sector_label,cat_label,city_label,state_name,region_label,hours_label,wikidata_id,source_url
+Domino's,National Chains,QSR and Fast Food,Fast food restaurants,Orange Beach,Alabama,South,Extended Hours,Q839466,https://pizza.dominos.com/alabama/orange-beach/25814-canal-rd
+Domino's,National Chains,QSR and Fast Food,Fast food restaurants,Orange Beach,Alabama,South,Extended Hours,Q839466,https://pizza.dominos.com/alabama/orange-beach/3099-loop-rd-unit-2
+Krispy Krunchy Chicken,National Chains,QSR and Fast Food,Fast food restaurants,Orange Beach,Alabama,South,Standard Hours,Q65087447,https://locations.krispykrunchy.com/al/orange-beach/23679-canal-road
+Krispy Krunchy Chicken,National Chains,QSR and Fast Food,Fast food restaurants,Orange Beach,Alabama,South,Extended Hours,Q65087447,https://locations.krispykrunchy.com/al/orange-beach/26787-canal-road
+Krispy Krunchy Chicken,National Chains,QSR and Fast Food,Fast food restaurants,Orange Beach,Alabama,South,Open 24 Hours,Q65087447,https://locations.krispykrunchy.com/al/orange-beach/6787-north-foley-beach-express
+Papa John's,National Chains,QSR and Fast Food,Fast food restaurants,Orange Beach,Alabama,South,Extended Hours,Q2759586,https://locations.papajohns.com/united-states/al/36561/orange-beach/24515-commercial-avenue
+Pizza Hut,National Chains,Restaurants and Cafes,Restaurants,Orange Beach,Alabama,South,Extended Hours,Q191615,https://locations.pizzahut.com/al/orange-beach/25908-i-canal-road
+Planet Smoothie,Regional Chains,QSR and Fast Food,Fast food restaurants,Orange Beach,Alabama,South,,Q7201170,https://www.planetsmoothie.com/stores/orange-beach/19241
+Smoothie King,National Chains,QSR and Fast Food,Fast food restaurants,Orange Beach,Alabama,South,,Q5491421,https://locations.smoothieking.com/ll/us/al/orangebeach/24824-canal-rd/
+Starbucks,National Chains,Restaurants and Cafes,Cafes,Orange Beach,Alabama,South,Standard Hours,Q37158,https://www.starbucks.com/apiproxy/v1/locations?lat=&lng=-
+Subway,National Chains,QSR and Fast Food,Fast food restaurants,Orange Beach,Alabama,South,,Q244457,https://github.com/alltheplaces/alltheplaces/blob/master/locations/spiders/subway_us.py
+Waffle House,National Chains,Restaurants and Cafes,Restaurants,Orange Beach,Alabama,South,Open 24 Hours,Q1701206,https://locations.wafflehouse.com/orangebeach-al-925/
+Arby's,National Chains,QSR and Fast Food,Fast food restaurants,Robertsdale,Alabama,South,Extended Hours,Q630866,https://www.arbys.com/locations/us/al/robertsdale/22111-highway-59/store-6642/
+Domino's,National Chains,QSR and Fast Food,Fast food restaurants,Robertsdale,Alabama,South,Extended Hours,Q839466,https://pizza.dominos.com/alabama/robertsdale/21545-highway-59-south
+Krispy Krunchy Chicken,National Chains,QSR and Fast Food,Fast food restaurants,Robertsdale,Alabama,South,Standard Hours,Q65087447,https://locations.krispykrunchy.com/al/robertsdale/19040-us-highway-90
+Krispy Krunchy Chicken,National Chains,QSR and Fast Food,Fast food restaurants,Robertsdale,Alabama,South,Standard Hours,Q65087447,https://locations.krispykrunchy.com/al/robertsdale/22197-city-road-87
+Papa John's,National Chains,QSR and Fast Food,Fast food restaurants,Robertsdale,Alabama,South,Extended Hours,Q2759586,https://locations.papajohns.com/united-states/al/36567/robertsdale/22420-state-hwy-59
+Pizza Hut,National Chains,Restaurants and Cafes,Restaurants,Robertsdale,Alabama,South,Extended Hours,Q191615,https://locations.pizzahut.com/al/robertsdale/22722-hwy-59-s
+Sbarro,Regional Chains,QSR and Fast Food,Fast food restaurants,Robertsdale,Alabama,South,Extended Hours,Q2589409,https://sbarro.com/locations/al/robertsdale/ta-robertsdale/
+Scooter's Coffee,Regional Chains,Restaurants and Cafes,Cafes,Robertsdale,Alabama,South,Standard Hours,Q117280308,https://code.metalocator.com/webapi/api/search/?Itemid=12991&limit=100000
+Sonic,National Chains,QSR and Fast Food,Fast food restaurants,Robertsdale,Alabama,South,Extended Hours,Q7561808,https://www.sonicdrivein.com/locations/us/al/robertsdale/21841-highway-59/store-4611/
+Subway,National Chains,QSR and Fast Food,Fast food restaurants,Robertsdale,Alabama,South,,Q244457,https://github.com/alltheplaces/alltheplaces/blob/master/locations/spiders/subway_us.py
+Waffle House,National Chains,Restaurants and Cafes,Restaurants,Robertsdale,Alabama,South,Open 24 Hours,Q1701206,https://locations.wafflehouse.com/robertsdale-al-1739/
+Wendy's,National Chains,QSR and Fast Food,Fast food restaurants,Robertsdale,Alabama,South,Extended Hours,Q550258,https://locations.wendys.com/united-states/al/robertsdale/21950-hwy-59-n
+Zaxby's,National Chains,QSR and Fast Food,Fast food restaurants,Robertsdale,Alabama,South,,Q8067525,https://www.zaxbys.com/locations/al/robertsdale/21141-state-highway-59
+Chick fil A,National Chains,QSR and Fast Food,Fast food restaurants,Saraland,Alabama,South,Extended Hours,Q491516,https://www.chick-fil-a.com/locations/al/saraland
+DQ Grill & Chill,National Chains,QSR and Fast Food,Fast food restaurants,Saraland,Alabama,South,,Q1141226,https://www.dairyqueen.com/en-us/locations/al/saraland/617-celeste-rd/13008
+Domino's,National Chains,QSR and Fast Food,Fast food restaurants,Saraland,Alabama,South,Extended Hours,Q839466,https://pizza.dominos.com/alabama/saraland/924-highway-43-south
+Firehouse Subs,National Chains,QSR and Fast Food,Fast food restaurants,Saraland,Alabama,South,Standard Hours,Q5451873,https://www.firehousesubs.com/store-locator/store/j1lPd0KzjmQDDqXEGnpXQx
+Five Guys,National Chains,QSR and Fast Food,Fast food restaurants,Saraland,Alabama,South,Extended Hours,Q1131810,https://restaurants.fiveguys.com/54-shell-st
+Freddy's,Regional Chains,QSR and Fast Food,Fast food restaurants,Saraland,Alabama,South,Extended Hours,Q5496837,https://www.freddys.com/location/saraland
+Godfather's Pizza,Regional Chains,Restaurants and Cafes,Restaurants,Saraland,Alabama,South,,Q5576353,https://www.godfathers.com/
+Great American Cookies,Regional Chains,QSR and Fast Food,Fast food restaurants,Saraland,Alabama,South,,Q5598629,https://ordernew.greatamericancookies.com/gac/1201-industrial-parkway-saraland-al-36571
+Hardee's,National Chains,QSR and Fast Food,Fast food restaurants,Saraland,Alabama,South,Standard Hours,Q1585088,https://locations.hardees.com/al/saraland/1016-highway-43/
+Huddle House,Regional Chains,Restaurants and Cafes,Restaurants,Saraland,Alabama,South,Standard Hours,Q5928324,https://www.huddlehouse.com/locations/al/saraland/803-saraland-boulevard
+KFC,National Chains,QSR and Fast Food,Fast food restaurants,Saraland,Alabama,South,Extended Hours,Q524757,https://locations.kfc.com/al/saraland/815-highway-43-s
+Krystal,Regional Chains,QSR and Fast Food,Fast food restaurants,Saraland,Alabama,South,,Q472195,https://www.krystal.com/locations/al/saraland/1211-industrial-pkwy/
+LongHorn Steakhouse,Regional Chains,Restaurants and Cafes,Restaurants,Saraland,Alabama,South,,Q3259007,https://www.longhornsteakhouse.com/api/restaurants
+Marco's Pizza,Regional Chains,QSR and Fast Food,Fast food restaurants,Saraland,Alabama,South,Extended Hours,Q6757382,https://www.marcos.com/api/v1.0/locations/stores/A5985C38-DC01-931F7186D567
+McAlister's Deli,Regional Chains,Restaurants and Cafes,Restaurants,Saraland,Alabama,South,Extended Hours,Q17020829,https://locations.mcalistersdeli.com/al/saraland/1020-industrial-parkway
+Papa John's,National Chains,QSR and Fast Food,Fast food restaurants,Saraland,Alabama,South,Extended Hours,Q2759586,https://locations.papajohns.com/united-states/al/36571/saraland/1088-industrial-parkway
+Pizza Hut,National Chains,Restaurants and Cafes,Restaurants,Saraland,Alabama,South,Extended Hours,Q191615,https://locations.pizzahut.com/al/saraland/12-hwy-43-south
+Popeyes,National Chains,QSR and Fast Food,Fast food restaurants,Saraland,Alabama,South,Extended Hours,Q1330910,https://www.popeyes.com/store-locator/store/restaurant_81847
+Popeyes,National Chains,QSR and Fast Food,Fast food restaurants,"Saraland, Al",Alabama,South,Extended Hours,Q1330910,https://www.popeyes.com/store-locator/store/restaurant_90594
+Ruby Tuesday,Regional Chains,Restaurants and Cafes,Restaurants,Saraland,Alabama,South,,Q7376400,https://www.rubytuesday.com/locations/
+Scooter's Coffee,Regional Chains,Restaurants and Cafes,Cafes,Saraland,Alabama,South,Standard Hours,Q117280308,https://code.metalocator.com/webapi/api/search/?Itemid=12991&limit=100000
+Smoothie King,National Chains,QSR and Fast Food,Fast food restaurants,Saraland,Alabama,South,,Q5491421,https://locations.smoothieking.com/ll/us/al/saraland/1097-industrial-pkwy/
+Starbucks,National Chains,Restaurants and Cafes,Cafes,Saraland,Alabama,South,Standard Hours,Q37158,https://www.starbucks.com/apiproxy/v1/locations?lat=&lng=-
+Subway,National Chains,QSR and Fast Food,Fast food restaurants,Saraland,Alabama,South,,Q244457,https://github.com/alltheplaces/alltheplaces/blob/master/locations/spiders/subway_us.py
+Taco Bell,National Chains,QSR and Fast Food,Fast food restaurants,Saraland,Alabama,South,Extended Hours,Q752941,https://locations.tacobell.com/al/saraland/827-hwy-43-s.html
